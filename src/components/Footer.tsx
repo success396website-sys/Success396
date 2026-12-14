@@ -222,21 +222,6 @@ const Footer = () => {
           </motion.div>
         </div>
 
-        {/* D&B DUNS Registered Seal */}
-        <div className="mb-8 flex justify-center md:justify-start">
-          <iframe
-            id="Iframe1"
-            title="D&B DUNS Registered Seal"
-            src="https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1"
-            width="114"
-            height="97"
-            frameBorder="0"
-            scrolling="no"
-            allowTransparency={true}
-            loading="lazy"
-          />
-        </div>
-
         {/* Bottom bar */}
         <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-white/50 text-xs">
